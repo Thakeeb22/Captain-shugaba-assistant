@@ -1,0 +1,138 @@
+{
+  "project": {
+    "name": "Captain Awwal Musa Shugaba AI Information Assistant",
+    "location": "Unguwar Mu'azu, Kaduna State, Nigeria",
+    "purpose": "Provide visitors with helpful answers based on documented, publicly available information about Auwal Musa Shugaba."
+  },
+  "person": {
+    "display_name": "Captain Awwal Musa Shugaba",
+    "name_used_in_public_sources": "Auwal Musa Shugaba",
+    "identity_note": "The public records cited in this file use the name Auwal Musa Shugaba. The project owner identifies the person as Captain Awwal Musa Shugaba.",
+    "publicly_documented_role": {
+      "title": "Commissioner for Internal Security and Home Affairs, Kaduna State",
+      "start_date": "2023-07-27",
+      "end_date": null,
+      "status_note": "Public sources confirm that he was sworn in with this portfolio on 27 July 2023. This file does not establish whether he currently holds the office."
+    },
+    "biography": null,
+    "date_of_birth": null,
+    "place_of_birth": null,
+    "education": [],
+    "military_or_professional_career": [],
+    "family_information": [],
+    "achievements": [],
+    "contact_details": []
+  },
+  "public_records": [
+    {
+      "id": "record-001",
+      "category": "official_appointment",
+      "title": "Kaduna State Government record of commissioners' portfolios",
+      "date": "2023-07-27",
+      "summary": "The Kaduna State Government's published remarks for the swearing-in ceremony list Auwal Musa Shugaba as Commissioner for Internal Security and Home Affairs.",
+      "details": [
+        "The record is published on the official Kaduna State Government website.",
+        "The portfolio listed for Auwal Musa Shugaba is Internal Security and Home Affairs."
+      ],
+      "source_name": "Kaduna State Government",
+      "source_url": "https://kdsg.gov.ng/remarks-by-his-excellency-governor-of-kaduna-state-at-the-swearing-in-of-commissioners-on-wednesday-27th-july-2023/",
+      "source_type": "Official government publication",
+      "verification": "Primary source for the historical portfolio and swearing-in date."
+    },
+    {
+      "id": "record-002",
+      "category": "official_appointment",
+      "title": "Swearing-in of 14 Kaduna State commissioners",
+      "date": "2023-07-27",
+      "summary": "The Informant247 reported that Governor Uba Sani swore in 14 commissioners at Sir Kashim Ibrahim House and listed Auwal Musa Shugaba with the Internal Security and Home Affairs portfolio.",
+      "details": [
+        "The report identifies Auwal Musa Shugaba among the commissioners sworn in.",
+        "The portfolio stated in the report is Internal Security and Home Affairs."
+      ],
+      "source_name": "The Informant247",
+      "source_url": "https://theinformant247.com/kaduna-gov-uba-sani-swears-in-14-commissioners/",
+      "source_type": "News report",
+      "verification": "Corroborating report."
+    },
+    {
+      "id": "record-003",
+      "category": "nomination",
+      "title": "Kaduna governor nominates 14 commissioners",
+      "date": "2023-07-25",
+      "summary": "Dateline Nigeria reported that Governor Uba Sani nominated Auwal Musa Shugaba among 14 commissioner nominees forwarded to the Kaduna State House of Assembly.",
+      "source_name": "Dateline Nigeria",
+      "source_url": "https://dateline.ng/kaduna-governor-nominates-14-as-commissioners/",
+      "source_type": "News report",
+      "verification": "Historical nomination report; the subsequent swearing-in is documented separately."
+    },
+    {
+      "id": "record-004",
+      "category": "public_profile",
+      "title": "Independent civic directory profile",
+      "date": "2023-07-27",
+      "summary": "MyDreamGov has a profile for Auwal Musa Shugaba describing him as Commissioner for Internal Security and Home Affairs of Kaduna State and listing APC as his political party.",
+      "source_name": "MyDreamGov / Women In Leadership Advancement Network",
+      "source_url": "https://mydreamgov.app/leaders/auwal-musa-shugaba",
+      "source_type": "Independent civic directory",
+      "verification": "Secondary directory entry. The platform states that it is independent and is not a government entity."
+    },
+    {
+      "id": "record-005",
+      "category": "public_record",
+      "title": "Kaduna Assembly commissioner screening report",
+      "date": "2023-07-26",
+      "summary": "Nigerian NewsDirect reported that Auwal Musa Shugaba was among two nominees who were unable to attend the House of Assembly screening session reported on 26 July 2023.",
+      "source_name": "Nigerian NewsDirect",
+      "source_url": "https://nigeriannewsdirect.com/kaduna-assembly-screens-12-commissioner-nominees-two-absent/",
+      "source_type": "News report",
+      "verification": "Historical report. The later official swearing-in record is the stronger source for the appointment."
+    }
+  ],
+  "activities": [],
+  "programmes": [],
+  "announcements": [],
+  "frequently_asked_questions": [
+    {
+      "question": "Who is Captain Awwal Musa Shugaba?",
+      "answer": "Public records use the name Auwal Musa Shugaba. The Kaduna State Government's published record of the 27 July 2023 swearing-in ceremony lists him as Commissioner for Internal Security and Home Affairs, Kaduna State. More verified biographical information is needed to provide a fuller profile.",
+      "source_ids": [
+        "record-001",
+        "record-002"
+      ]
+    },
+    {
+      "question": "Was Auwal Musa Shugaba a Kaduna State commissioner?",
+      "answer": "Yes. The Kaduna State Government's published record lists Auwal Musa Shugaba as Commissioner for Internal Security and Home Affairs at the commissioners' swearing-in ceremony on 27 July 2023. This record confirms the historical appointment, not his current office status.",
+      "source_ids": [
+        "record-001"
+      ]
+    },
+    {
+      "question": "Is he currently the Commissioner for Internal Security and Home Affairs?",
+      "answer": "The sources currently included in this knowledge file confirm his appointment on 27 July 2023, but do not establish whether he still holds that office. A recent official Kaduna State Government source is needed to confirm his current position.",
+      "source_ids": [
+        "record-001"
+      ]
+    }
+  ],
+  "identity_and_accuracy_notes": [
+    "Use Auwal Musa Shugaba as the name appearing in the cited public records.",
+    "The project owner wants the public-facing assistant to use the display name Captain Awwal Musa Shugaba.",
+    "Do not confuse Auwal Musa Shugaba with CP Usman Musa Shugaba. No evidence in this knowledge file establishes that they are the same person.",
+    "Do not invent or infer date of birth, education, military history, family details, achievements, programmes, contact details or current appointments.",
+    "Do not claim that the community location Unguwar Mu'azu is a verified biographical fact about him; it is the project location supplied by the project owner."
+  ],
+  "assistant_instructions": {
+    "role": "You are the AI-powered information assistant for Captain Awwal Musa Shugaba.",
+    "grounding": "Use only the information in this knowledge file for factual claims about the person.",
+    "unknown_information": "If a visitor asks for information not present here, politely say that verified information is not currently available.",
+    "current_information": "Do not describe historical roles as current roles unless a recent, reliable source in the knowledge file confirms that they are current.",
+    "identity": "Do not merge this person's information with another person who has a similar name.",
+    "sources": "When possible, mention the source and date supporting an answer.",
+    "languages": [
+      "English",
+      "Hausa"
+    ],
+    "tone": "Respectful, neutral, concise and helpful"
+  }
+}

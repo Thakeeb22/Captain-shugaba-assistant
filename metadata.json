@@ -1,0 +1,8 @@
+{
+  "name": "Captain Awwal Musa Shugaba — AI Information Assistant",
+  "description": "Official AI-powered public information portal and verified knowledge assistant for Captain Awwal Musa Shugaba, Unguwar Mu'azu, Kaduna State, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
